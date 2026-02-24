@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>GamerStack Store</title>
+</head>
+<body>
+
+    <header>
+        <div id="cart-counter">
+            <div>Koszyk: <span>0</span> gier</div>
+                <div class="cart-btns">
+                    <button onclick="obliczSume()">Suma</button>
+                    <button onclick="wyczyscKoszyk()" class="clear-btn">Opróżnij</button>
+                </div>
+            </div>
+    </header>
+
+    <input type="text" id="search-input" placeholder="Szukaj gry...">
+    <section>
+        <div class="categories">
+            <button onclick="filterByCategory('all')">Wszystkie</button>
+            <button onclick="filterByCategory('sport')">Sportowe</button>
+            <button onclick="filterByCategory('rpg')">RPG</button>
+            <button onclick="filterByCategory('akcja')">Akcja</button>
+        </div>
+    </section>
+    
+    <section>
+        <div class="sort">
+            <button onclick="SortByPriceT()">od najtańszych</button>
+            <button onclick="SortByPriceD()">od najdroższych</button>
+        </div>
+    </section>
+
+  
+        <div id="shop-container">
+            <h1>GamerStack Store </h1>
+        <button id="load-games">Pokaż ofertę gier</button>
+        
+        <div id="games-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
